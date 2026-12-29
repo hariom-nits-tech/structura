@@ -1,2 +1,9 @@
+document.addEventListener("DOMContentLoaded", () => {
+    const startBtn = document.querySelector(".start-btn");
 
-console.log("Structura application initialized!");
+    if (startBtn) {
+        startBtn.addEventListener("click", () => {
+            window.location.href = "analysis.html";
+        });
+    }
+});

@@ -1,4 +1,3 @@
-
 /* General Reset */
 * {
     margin: 0;
@@ -233,6 +232,61 @@ footer {
     text-align: center;
     padding: 22px;
     font-size: 14px;
+}
+
+/* Analysis Page */
+.analysis-page {
+    max-width: 720px;
+    margin: 48px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 24px;
+}
+
+.analysis-card,
+.results-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px;
+}
+
+.analysis-card .subtitle {
+    color: #64748b;
+    margin: 8px 0 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 16px;
+}
+
+.form-group input {
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.results-list div {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.results-list div:last-child {
+    border-bottom: none;
+}
+
+.results-list dt {
+    color: #475569;
+}
+
+.results-list dd {
+    font-weight: bold;
 }
 
 /* Responsive Design */

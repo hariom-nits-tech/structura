@@ -58,7 +58,7 @@ function analyzeBeam(beamObj) {
 }
 
 // --- Verification for default beam (Task 2–7 & Challenge) ---
-console.log(`Cross-sectional area: ${calculateArea(beam.width, beam.depth)} m²`);
+console.log(`Cross-sectional area: ${Number(calculateArea(beam.width, beam.depth).toFixed(4))} m²`);
 console.log(`Total load: ${calculateTotalLoad(beam.udl, beam.length)} kN`);
 console.log("Reactions:", calculateReactions(beam.udl, beam.length));
 console.log(`Maximum bending moment: ${calculateMaxMoment(beam.udl, beam.length)} kN·m`);
